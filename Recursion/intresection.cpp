@@ -1,7 +1,7 @@
 #include<iostream>
 #include<vector>
 using namespace std;
-void mergeArray(const vector<int>& A, int m, const vector<int>& B, int n)
+void Intersection(const vector<int>& A, int m, const vector<int>& B, int n)
 {
     vector<int>C;
     int i = 0, j = 0;
@@ -52,5 +52,5 @@ int main()
    B.push_back(60);
    B.push_back(60);
    B.push_back(80);
-   mergeArray(A, A.size(), B, B.size());
+   Intersection(A, A.size(), B, B.size());
 }
